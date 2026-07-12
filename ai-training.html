@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Training Program — Generative AI & Content Generation | MPK Digital</title>
+<meta name="description" content="Learn Generative AI and AI content generation with MPK Digital's practical training program. Open to everyone — no technical background needed. Register today.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="MPK Digital">
+<link rel="canonical" href="https://mpkdigital.co.ke/ai-training.html">
+<meta property="og:title" content="AI Training Program — Get Started with AI | MPK Digital">
+<meta property="og:description" content="Learn Generative AI and AI content generation with MPK Digital. Practical training for everyone — no technical background needed.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mpkdigital.co.ke/ai-training.html">
+<meta property="og:site_name" content="MPK Digital">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Training Program | MPK Digital Kenya">
+<meta name="twitter:description" content="Learn Generative AI and content generation. Practical, beginner-friendly AI training from MPK Digital.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Course",
+  "name":"MPK Digital AI Training — Generative AI & Content Generation",
+  "description":"Learn how to use Generative AI and AI content generation tools to grow your business, boost productivity, and stay ahead in the digital economy. Open to everyone — no technical background required.",
+  "provider":{"@type":"Organization","name":"MPK Digital","url":"https://mpkdigital.co.ke"},
+  "url":"https://mpkdigital.co.ke/ai-training.html",
+  "inLanguage":"en",
+  "educationalLevel":"Beginner",
+  "audience":{"@type":"Audience","audienceType":"Everyone — entrepreneurs, marketers, students, professionals"},
+  "teaches":["Generative AI fundamentals","AI content creation","ChatGPT and Claude for business","AI image and video generation","AI workflow automation","Prompt engineering"]
+}
+</script>
+<style>
+:root{
+  --blue:#0A3CFF;--blue-dk:#0228CC;--blue-lt:#EEF2FF;--blue-mid:#DBEAFE;
+  --red:#E81C24;--red-dk:#B91C1C;--green:#16A34A;
+  --dark:#0F172A;--body-c:#334155;--muted:#64748B;--subtle:#94A3B8;
+  --border:#E2E8F0;--bg:#F8FAFF;--white:#FFFFFF;
+  --font-d:'Plus Jakarta Sans',sans-serif;
+  --font-b:'Inter',sans-serif;
+  --nav-h:64px;--ease:.22s cubic-bezier(.4,0,.2,1);
+  --sh:0 2px 12px rgba(10,60,255,.07),0 1px 3px rgba(15,23,42,.05);
+  --sh-lg:0 8px 32px rgba(10,60,255,.11),0 2px 8px rgba(15,23,42,.06);
+  --r:10px;--r-lg:16px;--max-w:1160px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-b);background:var(--bg);color:var(--body-c);
+  line-height:1.65;-webkit-font-smoothing:antialiased;font-size:16px}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:999;height:var(--nav-h);
+  background:rgba(255,255,255,.97);backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--border);
+  display:grid;grid-template-columns:1fr auto 1fr;
+  align-items:center;padding:0 clamp(20px,3vw,48px);
+  transition:box-shadow var(--ease)}
+.nav.scrolled{box-shadow:var(--sh)}
+.nav-logo{font-family:var(--font-d);font-weight:800;font-size:1.2rem;
+  color:var(--dark);letter-spacing:-.4px;white-space:nowrap;justify-self:start}
+.nav-logo span{color:var(--red)}
+.nav-links{display:flex;align-items:center;gap:2px;list-style:none;justify-self:center}
+.nav-links a{font-family:var(--font-d);font-weight:600;font-size:.76rem;
+  color:var(--body-c);padding:6px 10px;border-radius:8px;
+  transition:background var(--ease),color var(--ease);white-space:nowrap;display:block}
+.nav-links a:hover,.nav-links a.active{background:var(--blue-lt);color:var(--blue)}
+.nav-links a.nav-hot{background:var(--red);color:white!important;
+  padding:6px 12px;border-radius:8px}
+.nav-links a.nav-hot:hover{background:var(--red-dk);transform:translateY(-1px)}
+.nav-right{justify-self:end}
+.nav-cta{background:var(--blue);color:var(--white)!important;padding:8px 18px;
+  border-radius:8px;font-family:var(--font-d);font-weight:700;font-size:.78rem;
+  transition:background var(--ease),transform var(--ease)}
+.nav-cta:hover{background:var(--blue-dk);transform:translateY(-1px)}
+.nav-ham{display:none;flex-direction:column;gap:5px;cursor:pointer;
+  padding:7px;border:none;background:transparent;border-radius:8px;justify-self:end}
+.nav-ham span{display:block;width:20px;height:2px;background:var(--dark);
+  border-radius:2px;transition:all var(--ease)}
+.nav-ham.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-ham.open span:nth-child(2){opacity:0}
+.nav-ham.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-nav{display:none;position:fixed;top:var(--nav-h);left:0;right:0;
+  background:var(--white);border-bottom:1px solid var(--border);
+  box-shadow:var(--sh-lg);z-index:998;padding:10px 20px 20px;
+  max-height:calc(100vh - var(--nav-h));overflow-y:auto}
+.mobile-nav.open{display:block}
+.mobile-nav a{display:block;padding:10px 14px;border-radius:9px;
+  font-family:var(--font-d);font-weight:600;font-size:.88rem;
+  color:var(--dark);transition:background var(--ease);margin-bottom:2px}
+.mobile-nav a:hover,.mobile-nav a.active{background:var(--blue-lt);color:var(--blue)}
+.mobile-nav a.mob-hot{background:#FEE8E9;color:var(--red)!important}
+.mob-divider{height:1px;background:var(--border);margin:10px 0}
+
+/* LAYOUT */
+.wrap{max-width:var(--max-w);margin:0 auto;padding:0 clamp(20px,3vw,48px)}
+.section{padding:clamp(48px,7vw,88px) 0}
+.section-alt{background:var(--white)}
+
+/* BREADCRUMB */
+.breadcrumb{display:flex;align-items:center;gap:7px;font-size:.78rem;
+  color:var(--subtle);margin-bottom:20px;flex-wrap:wrap}
+.breadcrumb a{color:var(--blue)}
+.breadcrumb a:hover{text-decoration:underline}
+.breadcrumb-sep{color:var(--border)}
+
+/* HERO */
+.hero{
+  min-height:76vh;display:flex;align-items:center;
+  background:linear-gradient(140deg,#0F172A 0%,#1A237E 50%,#0A3CFF 100%);
+  position:relative;overflow:hidden;padding-top:var(--nav-h);
+}
+.hero-dots{position:absolute;inset:0;
+  background-image:radial-gradient(circle,rgba(255,255,255,.06) 1.5px,transparent 1.5px);
+  background-size:28px 28px;pointer-events:none}
+.hero-glow{position:absolute;top:-150px;right:-100px;width:600px;height:600px;
+  border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.08) 0%,transparent 65%);
+  pointer-events:none}
+.hero-glow2{position:absolute;bottom:-80px;left:-60px;width:400px;height:400px;
+  border-radius:50%;
+  background:radial-gradient(circle,rgba(232,28,36,.15) 0%,transparent 65%);
+  pointer-events:none}
+.hero-inner{
+  display:grid;grid-template-columns:1.1fr 1fr;
+  gap:56px;align-items:center;
+  padding:clamp(48px,7vw,80px) 0;position:relative;z-index:1;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);
+  border-radius:100px;padding:6px 16px;
+  font-size:.74rem;font-weight:700;color:rgba(255,255,255,.9);
+  letter-spacing:.06em;text-transform:uppercase;margin-bottom:22px;
+}
+.hero-badge-dot{width:7px;height:7px;border-radius:50%;
+  background:#22C55E;animation:pulse 2s infinite;flex-shrink:0}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+.hero-title{
+  font-family:var(--font-d);
+  font-size:clamp(2rem,4.5vw,3.6rem);
+  font-weight:800;line-height:1.06;letter-spacing:-.035em;
+  color:white;margin-bottom:10px;
+}
+.hero-title em{font-style:normal;color:#60A5FA}
+.hero-title .hi{color:#F87171}
+.hero-sub-title{
+  font-family:var(--font-d);
+  font-size:clamp(1rem,2vw,1.4rem);
+  font-weight:600;color:rgba(255,255,255,.75);
+  margin-bottom:20px;letter-spacing:-.01em;
+}
+.hero-desc{font-size:clamp(.9rem,1.2vw,1rem);color:rgba(255,255,255,.65);
+  line-height:1.75;max-width:520px;margin-bottom:32px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:40px}
+.btn-hero-primary{
+  background:white;color:var(--blue);
+  font-family:var(--font-d);font-weight:800;font-size:.9rem;
+  padding:13px 28px;border-radius:var(--r);border:none;cursor:pointer;
+  text-decoration:none;display:inline-flex;align-items:center;gap:8px;
+  transition:all var(--ease);
+}
+.btn-hero-primary:hover{background:var(--blue-lt);transform:translateY(-2px);
+  box-shadow:0 8px 28px rgba(255,255,255,.2)}
+.btn-hero-outline{
+  background:transparent;color:white;
+  font-family:var(--font-d);font-weight:700;font-size:.9rem;
+  padding:12px 24px;border-radius:var(--r);
+  border:1.5px solid rgba(255,255,255,.35);
+  text-decoration:none;display:inline-flex;align-items:center;gap:8px;
+  transition:all var(--ease);cursor:pointer;
+}
+.btn-hero-outline:hover{background:rgba(255,255,255,.1);border-color:white}
+
+.hero-stats{
+  display:flex;gap:28px;flex-wrap:wrap;
+  padding-top:28px;border-top:1px solid rgba(255,255,255,.15);
+}
+.h-stat-n{font-family:var(--font-d);font-size:1.8rem;font-weight:800;
+  color:white;line-height:1;letter-spacing:-.03em}
+.h-stat-n sup{font-size:.85rem;color:#60A5FA}
+.h-stat-l{font-size:.73rem;color:rgba(255,255,255,.5);margin-top:3px}
+
+/* HERO RIGHT — course card */
+.course-card{
+  background:rgba(255,255,255,.07);
+  border:1px solid rgba(255,255,255,.15);
+  border-radius:20px;padding:28px;
+  backdrop-filter:blur(12px);
+}
+.cc-header{
+  background:linear-gradient(135deg,var(--blue),#6366F1);
+  border-radius:14px;padding:20px;margin-bottom:20px;
+  display:flex;align-items:center;gap:14px;
+}
+.cc-icon{font-size:2.2rem}
+.cc-label{font-size:.64rem;font-weight:700;letter-spacing:.12em;
+  text-transform:uppercase;color:rgba(255,255,255,.7);margin-bottom:3px}
+.cc-name{font-family:var(--font-d);font-weight:800;font-size:1rem;
+  color:white;line-height:1.25}
+.cc-modules{display:flex;flex-direction:column;gap:10px;margin-bottom:20px}
+.cc-mod{
+  display:flex;align-items:center;gap:10px;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);
+  border-radius:9px;padding:10px 14px;
+}
+.cc-mod-icon{font-size:1rem;flex-shrink:0}
+.cc-mod-name{font-size:.82rem;font-weight:600;color:rgba(255,255,255,.85)}
+.cc-mod-tag{font-size:.65rem;color:rgba(255,255,255,.45);margin-top:1px}
+.cc-footer{
+  display:flex;align-items:center;justify-content:space-between;
+  padding-top:16px;border-top:1px solid rgba(255,255,255,.1);
+}
+.cc-price{font-family:var(--font-d);font-weight:800;color:white;font-size:1.1rem}
+.cc-enroll{
+  background:var(--red);color:white;
+  font-family:var(--font-d);font-weight:700;font-size:.78rem;
+  padding:8px 18px;border-radius:8px;border:none;cursor:pointer;
+  transition:all var(--ease);text-decoration:none;
+}
+.cc-enroll:hover{background:var(--red-dk);transform:translateY(-1px)}
+
+/* EYEBROW */
+.eyebrow{display:inline-flex;align-items:center;gap:6px;
+  font-family:var(--font-d);font-size:.64rem;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;
+  color:var(--blue);background:rgba(10,60,255,.1);
+  padding:5px 13px;border-radius:100px;margin-bottom:16px;
+  border:1px solid rgba(10,60,255,.15)}
+.eyebrow.red{color:var(--red);background:#FEE8E9;border-color:rgba(232,28,36,.15)}
+.eyebrow.green{color:var(--green);background:#F0FDF4;border-color:rgba(22,163,74,.15)}
+.eyebrow.white{color:white;background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.2)}
+
+/* TYPOGRAPHY */
+.h2{font-family:var(--font-d);font-size:clamp(1.45rem,2.4vw,2rem);
+  font-weight:700;line-height:1.2;letter-spacing:-.025em;color:var(--dark)}
+.h3{font-family:var(--font-d);font-size:clamp(.95rem,1.4vw,1.1rem);
+  font-weight:700;line-height:1.35;color:var(--dark)}
+.lead{font-size:clamp(.95rem,1.1vw,1.05rem);color:var(--muted);
+  line-height:1.72;font-weight:400}
+.body-text{font-size:.93rem;color:#475569;line-height:1.74}
+.text-center{text-align:center}
+.text-sm{font-size:.78rem;color:var(--subtle)}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;gap:7px;padding:10px 22px;
+  border-radius:var(--r);border:none;cursor:pointer;
+  font-family:var(--font-d);font-weight:700;font-size:.82rem;
+  text-decoration:none;transition:all var(--ease);white-space:nowrap}
+.btn-blue{background:var(--blue);color:white}
+.btn-blue:hover{background:var(--blue-dk);transform:translateY(-2px);
+  box-shadow:0 6px 20px rgba(10,60,255,.3)}
+.btn-red{background:var(--red);color:white}
+.btn-red:hover{background:var(--red-dk);transform:translateY(-2px);
+  box-shadow:0 6px 20px rgba(232,28,36,.28)}
+.btn-outline{background:transparent;color:var(--blue);border:1.5px solid var(--blue)}
+.btn-outline:hover{background:var(--blue);color:white}
+.btn-ghost{background:transparent;color:var(--dark);border:1.5px solid var(--border)}
+.btn-ghost:hover{border-color:var(--blue);color:var(--blue);background:var(--blue-lt)}
+.btn-sm{padding:8px 16px;font-size:.76rem}
+.btn-lg{padding:14px 32px;font-size:.92rem}
+.btn-full{width:100%;justify-content:center}
+.btn-white{background:white;color:var(--blue)}
+.btn-white:hover{background:var(--blue-lt);transform:translateY(-2px)}
+.btn-outline-w{background:transparent;color:white;
+  border:1.5px solid rgba(255,255,255,.35)}
+.btn-outline-w:hover{background:rgba(255,255,255,.1)}
+
+/* SECTION HEADERS */
+.sec-head{margin-bottom:44px}
+.sec-head .h2{margin-bottom:10px}
+.sec-row{display:flex;align-items:flex-end;justify-content:space-between;
+  gap:20px;flex-wrap:wrap;margin-bottom:40px}
+
+/* WHAT YOU LEARN — MODULE CARDS */
+.modules-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.mod-card{
+  background:var(--white);border:1px solid var(--border);
+  border-radius:var(--r-lg);padding:26px;
+  transition:all var(--ease);position:relative;overflow:hidden;
+}
+.mod-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,var(--blue),#6366F1);
+}
+.mod-card:hover{border-color:var(--blue);box-shadow:var(--sh-lg);
+  transform:translateY(-4px)}
+.mod-card.red-top::before{background:linear-gradient(90deg,var(--red),#F87171)}
+.mod-card.green-top::before{background:linear-gradient(90deg,var(--green),#34D399)}
+.mod-num{font-family:var(--font-d);font-size:1.8rem;font-weight:800;
+  color:var(--blue-mid);line-height:1;margin-bottom:10px;letter-spacing:-.04em}
+.mod-num.red{color:#FCA5A5}
+.mod-num.green{color:#86EFAC}
+.mod-icon{font-size:1.6rem;margin-bottom:12px}
+.mod-card .h3{margin-bottom:8px;font-size:.98rem}
+.mod-card p{font-size:.83rem;color:var(--muted);line-height:1.62;margin-bottom:16px}
+.mod-topics{display:flex;flex-direction:column;gap:5px}
+.mod-topic{display:flex;align-items:center;gap:7px;font-size:.78rem;color:var(--muted)}
+.mod-topic::before{content:'✓';color:var(--blue);font-weight:700;font-size:.72rem;flex-shrink:0}
+
+/* WHO IS THIS FOR */
+.who-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.who-card{
+  background:var(--white);border:1px solid var(--border);
+  border-radius:var(--r-lg);padding:22px 18px;text-align:center;
+  transition:all var(--ease);
+}
+.who-card:hover{border-color:var(--blue);box-shadow:var(--sh);transform:translateY(-3px)}
+.who-icon{font-size:2rem;margin-bottom:12px}
+.who-title{font-family:var(--font-d);font-weight:700;font-size:.9rem;
+  color:var(--dark);margin-bottom:7px}
+.who-desc{font-size:.78rem;color:var(--muted);line-height:1.58}
+
+/* WHAT YOU GET */
+.benefits-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.benefit-item{
+  display:flex;gap:14px;align-items:flex-start;
+  background:var(--white);border:1px solid var(--border);
+  border-radius:var(--r-lg);padding:20px;
+  transition:all var(--ease);
+}
+.benefit-item:hover{border-color:var(--blue);box-shadow:var(--sh)}
+.benefit-icon{width:40px;height:40px;border-radius:10px;background:var(--blue-lt);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.1rem;flex-shrink:0}
+.benefit-icon.red{background:#FEE8E9}
+.benefit-icon.green{background:#F0FDF4}
+.benefit-icon.amber{background:#FFFBEB}
+.benefit-title{font-family:var(--font-d);font-weight:700;font-size:.88rem;
+  color:var(--dark);margin-bottom:4px}
+.benefit-desc{font-size:.79rem;color:var(--muted);line-height:1.58}
+
+/* STEPS */
+.steps-list{display:flex;flex-direction:column;gap:0}
+.step{display:flex;gap:20px;align-items:flex-start;
+  padding:22px 0;border-bottom:1px solid var(--border)}
+.step:last-child{border-bottom:none}
+.step-n{width:40px;height:40px;border-radius:10px;background:var(--blue);
+  color:white;font-family:var(--font-d);font-weight:800;font-size:.88rem;
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  box-shadow:0 4px 12px rgba(10,60,255,.25)}
+.step h4{font-family:var(--font-d);font-weight:700;font-size:.92rem;
+  color:var(--dark);margin-bottom:4px}
+.step p{font-size:.82rem;color:var(--muted);line-height:1.6}
+
+/* FORM SECTION */
+.form-section{
+  background:linear-gradient(140deg,#0F172A 0%,#1A237E 50%,#0A3CFF 100%);
+  padding:clamp(48px,7vw,80px) 0;
+  position:relative;overflow:hidden;
+}
+.form-section::before{
+  content:'';position:absolute;inset:0;
+  background-image:radial-gradient(circle,rgba(255,255,255,.04) 1px,transparent 1px);
+  background-size:26px 26px;
+}
+.form-layout{
+  display:grid;grid-template-columns:1fr 1.5fr;
+  gap:56px;align-items:start;position:relative;z-index:1;
+}
+.form-info h2{color:white;margin-bottom:12px}
+.form-info .lead{color:rgba(255,255,255,.68);margin-bottom:28px}
+.form-features{display:flex;flex-direction:column;gap:12px;margin-bottom:32px}
+.form-feat{display:flex;align-items:center;gap:12px;
+  font-size:.86rem;color:rgba(255,255,255,.75);font-weight:500}
+.form-feat-icon{width:32px;height:32px;border-radius:8px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);
+  display:flex;align-items:center;justify-content:center;
+  font-size:.95rem;flex-shrink:0}
+.form-card{
+  background:var(--white);border-radius:20px;
+  padding:clamp(24px,3vw,36px);
+  box-shadow:0 20px 60px rgba(0,0,0,.25);
+}
+.form-card-title{font-family:var(--font-d);font-weight:800;
+  font-size:1.15rem;color:var(--dark);margin-bottom:5px}
+.form-card-sub{font-size:.83rem;color:var(--muted);margin-bottom:24px;line-height:1.52}
+
+/* GOOGLE FORM EMBED */
+.gform-wrap{
+  border-radius:var(--r-lg);overflow:hidden;
+  background:var(--white);
+}
+.gform-wrap iframe{
+  width:100%;border:none;display:block;
+  border-radius:var(--r-lg);
+  min-height:820px;
+}
+.gform-placeholder{
+  background:var(--bg);border:2px dashed var(--border);
+  border-radius:var(--r-lg);padding:48px 32px;text-align:center;
+  min-height:400px;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:16px;
+}
+.gform-placeholder-icon{font-size:3rem}
+.gform-placeholder h3{font-family:var(--font-d);font-weight:700;
+  font-size:1.05rem;color:var(--dark)}
+.gform-placeholder p{font-size:.85rem;color:var(--muted);
+  max-width:320px;line-height:1.6}
+.gform-placeholder code{font-size:.78rem;background:var(--border);
+  padding:3px 8px;border-radius:5px;color:var(--dark)}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:8px}
+.faq-item{background:var(--white);border:1px solid var(--border);
+  border-radius:var(--r-lg);overflow:hidden}
+.faq-q{display:flex;align-items:center;justify-content:space-between;
+  padding:15px 20px;cursor:pointer;font-family:var(--font-d);font-weight:700;
+  font-size:.88rem;color:var(--dark);transition:background var(--ease);
+  gap:12px;user-select:none}
+.faq-q:hover{background:var(--bg)}
+.faq-arr{font-size:.72rem;transition:transform var(--ease);
+  flex-shrink:0;color:var(--subtle)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;
+  font-size:.85rem;color:var(--muted);line-height:1.7;padding:0 20px}
+.faq-item.open .faq-a{max-height:240px;padding:0 20px 16px}
+.faq-item.open .faq-arr{transform:rotate(180deg)}
+.faq-item.open .faq-q{color:var(--blue)}
+
+/* CTA BAND */
+.cta-band{background:linear-gradient(130deg,#1246FF 0%,#0228CC 60%,#011DAA 100%);
+  padding:clamp(48px,6vw,80px) 0;text-align:center;position:relative;overflow:hidden}
+.cta-band::before{content:'';position:absolute;inset:0;
+  background-image:radial-gradient(circle,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:22px 22px}
+.cta-band .h2{color:white;margin-bottom:10px}
+.cta-band .lead{color:rgba(255,255,255,.75);max-width:500px;margin:0 auto 28px}
+.cta-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;position:relative}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(18px);
+  transition:opacity .48s ease,transform .48s ease}
+.reveal.in{opacity:1;transform:translateY(0)}
+.reveal-d1{transition-delay:.07s}
+.reveal-d2{transition-delay:.14s}
+.reveal-d3{transition-delay:.21s}
+
+/* FOOTER */
+footer{background:var(--dark);color:rgba(255,255,255,.6)}
+.foot-inner{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr 1fr;
+  gap:40px;padding:clamp(48px,6vw,72px) 0 40px}
+.foot-logo{font-family:var(--font-d);font-weight:800;font-size:1.15rem;
+  color:white;margin-bottom:9px}
+.foot-logo span{color:var(--red)}
+.foot-tag{font-size:.8rem;color:rgba(255,255,255,.4);line-height:1.62;
+  max-width:190px;margin-bottom:16px}
+.foot-socials{display:flex;gap:8px}
+.foot-soc{width:30px;height:30px;border-radius:7px;
+  background:rgba(255,255,255,.08);display:flex;align-items:center;
+  justify-content:center;font-size:.8rem;color:rgba(255,255,255,.55);
+  transition:background var(--ease),color var(--ease);cursor:pointer}
+.foot-soc:hover{background:var(--blue);color:white}
+.foot-col h5{font-family:var(--font-d);font-size:.65rem;font-weight:700;
+  letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.3);
+  margin-bottom:12px}
+.foot-links{list-style:none}
+.foot-links li{margin-bottom:7px}
+.foot-links a{font-size:.82rem;color:rgba(255,255,255,.55);
+  transition:color var(--ease)}
+.foot-links a:hover{color:white}
+.foot-links a.hl{color:var(--red)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.08);padding:15px 0;
+  display:flex;align-items:center;justify-content:space-between;
+  gap:14px;flex-wrap:wrap}
+.foot-copy{font-size:.76rem;color:rgba(255,255,255,.3)}
+.foot-legal{display:flex;gap:16px}
+.foot-legal a{font-size:.76rem;color:rgba(255,255,255,.3);transition:color var(--ease)}
+.foot-legal a:hover{color:white}
+
+/* RESPONSIVE */
+@media(max-width:1100px){
+  .foot-inner{grid-template-columns:1fr 1fr 1fr;gap:32px}
+  .who-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:40px}
+  .form-layout{grid-template-columns:1fr;gap:40px}
+  .modules-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:768px){
+  .nav{grid-template-columns:1fr auto}
+  .nav-links,.nav-right{display:none}
+  .nav-ham{display:flex}
+  .modules-grid,.benefits-grid,.who-grid{grid-template-columns:1fr}
+  .hero-btns{flex-direction:column}
+  .hero-btns a{justify-content:center}
+  .course-card{display:none}
+  .foot-inner{grid-template-columns:1fr 1fr}
+}
+@media(max-width:520px){
+  .foot-inner{grid-template-columns:1fr}
+  .foot-bottom{flex-direction:column;align-items:flex-start}
+  .cta-btns{flex-direction:column;align-items:center}
+}
+</style>
+</head>
+<body>
+<nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+  <a href="index.html" class="nav-logo">MPK<span>.</span>Digital</a>
+  <ul class="nav-links" role="list">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="media.html">Media</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="learn.html">Learn</a></li>
+    <li><a href="digital-solutions.html">Digital Solutions</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="ai-training.html" class="nav-hot active">🤖 AI Training</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="contact.html" class="nav-cta">Contact</a>
+  </div>
+  <button class="nav-ham" id="ham" onclick="toggleNav()" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-nav" id="mob">
+  <a href="index.html">Home</a>
+  <a href="media.html">Media</a>
+  <a href="blog.html">Blog</a>
+  <a href="learn.html">Learn</a>
+  <a href="digital-solutions.html">Digital Solutions</a>
+  <a href="about.html">About</a>
+  <a href="ai-training.html" class="mob-hot">🤖 AI Training — Register Now</a>
+  <div class="mob-divider"></div>
+  <a href="contact.html" style="color:var(--blue);font-weight:700">✉ Contact Us</a>
+</div>
+
+<!-- ═══════ HERO ═══════ -->
+<section class="hero" aria-label="AI Training Hero">
+  <div class="hero-dots"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+  <div class="wrap">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          Enrolment Open — Limited Spots
+        </div>
+        <h1 class="hero-title">
+          Get Started<br>with <em>Generative</em><br><span class="hi">AI Today</span>
+        </h1>
+        <div class="hero-sub-title">AI Training for Everyone</div>
+        <p class="hero-desc">Master Generative AI and AI content creation — no technical background needed. Learn to use the world's most powerful AI tools to grow your business, create content, and work smarter.</p>
+        <div class="hero-btns">
+          <a href="#register" class="btn-hero-primary">Register Now — It's Free →</a>
+          <a href="#curriculum" class="btn-hero-outline">View Curriculum ↓</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="h-stat-n">100<sup>%</sup></div>
+            <div class="h-stat-l">Beginner Friendly</div>
+          </div>
+          <div>
+            <div class="h-stat-n">6</div>
+            <div class="h-stat-l">Core Modules</div>
+          </div>
+          <div>
+            <div class="h-stat-n">Cert<sup>✓</sup></div>
+            <div class="h-stat-l">On Completion</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Course card -->
+      <div class="course-card" aria-hidden="true">
+        <div class="cc-header">
+          <div class="cc-icon">🤖</div>
+          <div>
+            <div class="cc-label">MPK Digital</div>
+            <div class="cc-name">Generative AI &amp; Content<br>Generation Program</div>
+          </div>
+        </div>
+        <div class="cc-modules">
+          <div class="cc-mod">
+            <div class="cc-mod-icon">🧠</div>
+            <div>
+              <div class="cc-mod-name">AI Fundamentals</div>
+              <div class="cc-mod-tag">Module 1 · Beginner</div>
+            </div>
+          </div>
+          <div class="cc-mod">
+            <div class="cc-mod-icon">✍️</div>
+            <div>
+              <div class="cc-mod-name">AI Content Creation</div>
+              <div class="cc-mod-tag">Module 2 · Beginner</div>
+            </div>
+          </div>
+          <div class="cc-mod">
+            <div class="cc-mod-icon">🎨</div>
+            <div>
+              <div class="cc-mod-name">AI Images &amp; Visuals</div>
+              <div class="cc-mod-tag">Module 3 · Intermediate</div>
+            </div>
+          </div>
+          <div class="cc-mod">
+            <div class="cc-mod-icon">⚡</div>
+            <div>
+              <div class="cc-mod-name">AI Automation</div>
+              <div class="cc-mod-tag">Module 4 · Intermediate</div>
+            </div>
+          </div>
+          <div class="cc-mod">
+            <div class="cc-mod-icon">📣</div>
+            <div>
+              <div class="cc-mod-name">AI for Marketing</div>
+              <div class="cc-mod-tag">Module 5 · Applied</div>
+            </div>
+          </div>
+          <div class="cc-mod">
+            <div class="cc-mod-icon">🚀</div>
+            <div>
+              <div class="cc-mod-name">AI Business Strategy</div>
+              <div class="cc-mod-tag">Module 6 · Advanced</div>
+            </div>
+          </div>
+        </div>
+        <div class="cc-footer">
+          <div class="cc-price">Register Below 👇</div>
+          <a href="#register" class="cc-enroll">Enrol Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ WHO IS THIS FOR ═══════ -->
+<section class="section section-alt" aria-labelledby="who-h">
+  <div class="wrap">
+    <div class="text-center sec-head reveal" style="max-width:580px;margin:0 auto 40px">
+      <div class="eyebrow" style="justify-content:center">Who Is This For?</div>
+      <h2 class="h2" id="who-h">This Training Is for Everyone</h2>
+      <p class="lead" style="margin-top:10px">Whether you run a business, create content, work in marketing, or are just AI-curious — this program is designed for you.</p>
+    </div>
+    <div class="who-grid">
+      <div class="who-card reveal">
+        <div class="who-icon">💼</div>
+        <div class="who-title">Business Owners</div>
+        <div class="who-desc">Use AI to automate tasks, write proposals, create content, and run your business more efficiently.</div>
+      </div>
+      <div class="who-card reveal reveal-d1">
+        <div class="who-icon">📣</div>
+        <div class="who-title">Marketers</div>
+        <div class="who-desc">Create ad copy, social media posts, email campaigns, and SEO content 10x faster using AI tools.</div>
+      </div>
+      <div class="who-card reveal reveal-d2">
+        <div class="who-icon">🎬</div>
+        <div class="who-title">Content Creators</div>
+        <div class="who-desc">Generate ideas, scripts, captions, thumbnails, and creative content using generative AI.</div>
+      </div>
+      <div class="who-card reveal reveal-d3">
+        <div class="who-icon">🎓</div>
+        <div class="who-title">Students &amp; Job Seekers</div>
+        <div class="who-desc">Build an in-demand AI skill set that will differentiate you in any career or industry you choose.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ CURRICULUM ═══════ -->
+<section class="section" id="curriculum" aria-labelledby="curr-h">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">📚 Curriculum</div>
+      <h2 class="h2" id="curr-h">What You Will Learn</h2>
+      <p class="lead" style="margin-top:10px;max-width:560px">Six practical modules covering everything from AI basics to advanced business automation — all hands-on, all applicable from day one.</p>
+    </div>
+    <div class="modules-grid">
+      <div class="mod-card reveal">
+        <div class="mod-num">01</div>
+        <div class="mod-icon">🧠</div>
+        <h3 class="h3">AI Fundamentals</h3>
+        <p>Understand how generative AI works, the key tools available, and how to get started without any technical background.</p>
+        <div class="mod-topics">
+          <div class="mod-topic">What is Generative AI and how does it work?</div>
+          <div class="mod-topic">ChatGPT, Claude, Gemini — what each does best</div>
+          <div class="mod-topic">Understanding AI prompts and instructions</div>
+          <div class="mod-topic">AI ethics, accuracy, and responsible use</div>
+        </div>
+      </div>
+      <div class="mod-card reveal reveal-d1">
+        <div class="mod-num">02</div>
+        <div class="mod-icon">✍️</div>
+        <h3 class="h3">AI Content Creation</h3>
+        <p>Use AI to write blogs, articles, social media posts, product descriptions, emails, and business documents instantly.</p>
+        <div class="mod-topics">
+          <div class="mod-topic">Writing high-quality content with AI assistance</div>
+          <div class="mod-topic">Prompt engineering for better AI output</div>
+          <div class="mod-topic">Editing and refining AI-generated content</div>
+          <div class="mod-topic">Building a content workflow with AI</div>
+        </div>
+      </div>
+      <div class="mod-card reveal reveal-d2">
+        <div class="mod-num">03</div>
+        <div class="mod-icon">🎨</div>
+        <h3 class="h3">AI Images &amp; Visuals</h3>
+        <p>Generate professional graphics, logos, social media visuals, and creative assets using AI image generation tools.</p>
+        <div class="mod-topics">
+          <div class="mod-topic">Introduction to Midjourney, DALL·E, and Canva AI</div>
+          <div class="mod-topic">Creating on-brand visual content with AI</div>
+          <div class="mod-topic">AI image prompting techniques</div>
+          <div class="mod-topic">Using AI visuals for marketing and branding</div>
+        </div>
+      </div>
+      <div class="mod-card red-top reveal">
+        <div class="mod-num red">04</div>
+        <div class="mod-icon">⚡</div>
+        <h3 class="h3">AI Workflow Automation</h3>
+        <p>Automate repetitive business tasks using AI-powered tools — saving hours every week without writing a single line of code.</p>
+        <div class="mod-topics">
+          <div class="mod-topic">Introduction to Zapier and Make.com</div>
+          <div class="mod-topic">Building your first AI automation</div>
+          <div class="mod-topic">Automating emails, social posts, and reports</div>
+          <div class="mod-topic">AI chatbot setup for WhatsApp and websites</div>
+        </div>
+      </div>
+      <div class="mod-card red-top reveal reveal-d1">
+        <div class="mod-num red">05</div>
+        <div class="mod-icon">📣</div>
+        <h3 class="h3">AI for Marketing</h3>
+        <p>Apply AI across your entire digital marketing strategy — from SEO and Google Ads to social media and email campaigns.</p>
+        <div class="mod-topics">
+          <div class="mod-topic">AI-powered SEO content and keyword research</div>
+          <div class="mod-topic">Writing Google Ads and Meta Ads with AI</div>
+          <div class="mod-topic">AI social media scheduling and strategy</div>
+          <div class="mod-topic">Personalised email campaigns using AI</div>
+        </div>
+      </div>
+      <div class="mod-card green-top reveal reveal-d2">
+        <div class="mod-num green">06</div>
+        <div class="mod-icon">🚀</div>
+        <h3 class="h3">AI Business Strategy</h3>
+        <p>Build a complete AI strategy for your business — identifying where AI creates the most value and how to implement it sustainably.</p>
+        <div class="mod-topics">
+          <div class="mod-topic">Mapping AI opportunities in your business</div>
+          <div class="mod-topic">Building an AI-first content strategy</div>
+          <div class="mod-topic">Measuring AI impact on productivity and revenue</div>
+          <div class="mod-topic">Staying current as AI continues to evolve</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ WHAT YOU GET ═══════ -->
+<section class="section section-alt" aria-labelledby="benefits-h">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow green">🎁 What You Get</div>
+      <h2 class="h2" id="benefits-h">Everything Included in the Program</h2>
+      <p class="lead" style="margin-top:10px;max-width:520px">This is a complete, practical program — not just theory. You leave with real skills, real tools, and real results.</p>
+    </div>
+    <div class="benefits-grid">
+      <div class="benefit-item reveal">
+        <div class="benefit-icon">🧠</div>
+        <div>
+          <div class="benefit-title">6 Comprehensive Modules</div>
+          <div class="benefit-desc">Covering Generative AI from fundamentals to advanced business strategy — structured for progressive learning.</div>
+        </div>
+      </div>
+      <div class="benefit-item reveal reveal-d1">
+        <div class="benefit-icon green">🎓</div>
+        <div>
+          <div class="benefit-title">Certificate of Completion</div>
+          <div class="benefit-desc">An MPK Digital certificate you can share on LinkedIn and add to your professional profile upon completion.</div>
+        </div>
+      </div>
+      <div class="benefit-item reveal reveal-d2">
+        <div class="benefit-icon red">⚡</div>
+        <div>
+          <div class="benefit-title">Hands-On Practice Sessions</div>
+          <div class="benefit-desc">Every module includes real exercises using live AI tools — you learn by doing, not just watching or reading.</div>
+        </div>
+      </div>
+      <div class="benefit-item reveal reveal-d3">
+        <div class="benefit-icon amber">📋</div>
+        <div>
+          <div class="benefit-title">AI Tools Reference Guide</div>
+          <div class="benefit-desc">A curated, downloadable guide to the best AI tools for content, marketing, design, and automation.</div>
+        </div>
+      </div>
+      <div class="benefit-item reveal">
+        <div class="benefit-icon">💬</div>
+        <div>
+          <div class="benefit-title">Community Access</div>
+          <div class="benefit-desc">Join a WhatsApp group of fellow learners and MPK Digital trainers for ongoing support and AI updates.</div>
+        </div>
+      </div>
+      <div class="benefit-item reveal reveal-d1">
+        <div class="benefit-icon green">🌍</div>
+        <div>
+          <div class="benefit-title">Relevant to East Africa</div>
+          <div class="benefit-desc">All examples, use cases, and exercises are designed around Kenyan and East African business contexts.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ HOW IT WORKS ═══════ -->
+<section class="section" aria-labelledby="how-h">
+  <div class="wrap">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start">
+      <div>
+        <div class="eyebrow">📋 How It Works</div>
+        <h2 class="h2" id="how-h" style="margin-bottom:10px">Simple Steps to Get Started</h2>
+        <p class="lead" style="margin-bottom:32px">The process is straightforward — register, get your access, and start learning at your own pace.</p>
+        <div class="steps-list reveal">
+          <div class="step">
+            <div class="step-n">01</div>
+            <div>
+              <h4>Fill in the Registration Form</h4>
+              <p>Complete the short registration form below with your name, email, and a bit about your background. It takes under 2 minutes.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">02</div>
+            <div>
+              <h4>Receive Your Welcome Email</h4>
+              <p>We'll send you a confirmation email with your course access details, schedule, and everything you need to get started.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">03</div>
+            <div>
+              <h4>Join the Community</h4>
+              <p>You'll be added to our learner WhatsApp group and introduced to your fellow participants and your MPK Digital trainer.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">04</div>
+            <div>
+              <h4>Start Learning &amp; Get Certified</h4>
+              <p>Work through the six modules, complete the practical exercises, and receive your MPK Digital AI certificate on completion.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <!-- FAQ -->
+        <div class="eyebrow red" style="margin-top:4px">❓ Quick Questions</div>
+        <h2 class="h2" style="margin-bottom:24px">Common Questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <div class="faq-q" onclick="faqToggle(this)">Do I need any technical background? <span class="faq-arr">▾</span></div>
+            <div class="faq-a">No technical background is needed at all. This program is designed for complete beginners. If you can use a smartphone or browse the internet, you have everything you need to start.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="faqToggle(this)">Is this program free? <span class="faq-arr">▾</span></div>
+            <div class="faq-a">Registration is free. Once you register, we'll share full details about the program format, any costs involved, and what's included — before you commit to anything.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="faqToggle(this)">Is this online or in-person in Nairobi? <span class="faq-arr">▾</span></div>
+            <div class="faq-a">The program is available both online and in-person at our Nairobi cyber café. You can indicate your preference in the registration form and we'll confirm the format that works best for you.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="faqToggle(this)">How long does the program take? <span class="faq-arr">▾</span></div>
+            <div class="faq-a">The full program covers six modules and is designed to be completed at your own pace. Most participants complete it within 3–6 weeks depending on their schedule and learning speed.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="faqToggle(this)">What AI tools will I learn to use? <span class="faq-arr">▾</span></div>
+            <div class="faq-a">You'll get hands-on experience with ChatGPT, Claude, Gemini, Midjourney, DALL·E, Canva AI, Zapier, ManyChat, and several other leading AI tools for content, design, and automation.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="faqToggle(this)">Will I receive a certificate? <span class="faq-arr">▾</span></div>
+            <div class="faq-a">Yes. Every participant who completes all six modules receives an MPK Digital Certificate of Completion in Generative AI &amp; Content Generation — shareable on LinkedIn and your CV.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ REGISTRATION FORM ═══════ -->
+<div class="form-section" id="register">
+  <div class="wrap">
+    <div class="form-layout">
+      <div class="form-info">
+        <div class="eyebrow white" style="margin-bottom:16px">📝 Registration</div>
+        <h2 class="h2" style="color:white;margin-bottom:12px">Register for the AI Training Program</h2>
+        <p class="lead" style="color:rgba(255,255,255,.68);margin-bottom:28px">Fill in the form to secure your spot. We'll confirm your registration and send you everything you need to get started.</p>
+        <div class="form-features">
+          <div class="form-feat"><div class="form-feat-icon">✅</div>Open to everyone — no experience needed</div>
+          <div class="form-feat"><div class="form-feat-icon">🌍</div>Available online and in-person in Nairobi</div>
+          <div class="form-feat"><div class="form-feat-icon">🎓</div>Certificate of completion included</div>
+          <div class="form-feat"><div class="form-feat-icon">💬</div>WhatsApp community support included</div>
+          <div class="form-feat"><div class="form-feat-icon">⚡</div>Practical, hands-on AI tools training</div>
+          <div class="form-feat"><div class="form-feat-icon">🔒</div>Your information is kept private and secure</div>
+        </div>
+        <div style="margin-top:8px">
+          <p style="font-size:.82rem;color:rgba(255,255,255,.45);line-height:1.6">
+            Questions? Contact us on WhatsApp:<br>
+            <a href="https://wa.me/254700000000" style="color:#60A5FA;font-weight:600">+254 700 000 000</a>
+            &nbsp;or email&nbsp;
+            <a href="mailto:hello@mpkdigital.co.ke" style="color:#60A5FA;font-weight:600">hello@mpkdigital.co.ke</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <div class="form-card-title">🤖 AI Training — Registration Form</div>
+        <div class="form-card-sub">Complete all fields below. We'll confirm your registration within 24 hours.</div>
+
+        <!-- ═══ GOOGLE FORM EMBED ═══ -->
+        <!-- REPLACE the placeholder below with your Google Form <iframe> embed code -->
+        <!-- To get the embed code: Google Form → Send → </> icon → Copy iframe code -->
+        <!-- Set the iframe width="100%" and height="820" -->
+
+        <div class="gform-wrap" id="gform-container">
+
+          <!-- PLACEHOLDER — replace this entire div with your <iframe> tag -->
+          <div class="gform-placeholder">
+            <div class="gform-placeholder-icon">📋</div>
+            <h3>Google Form Coming Here</h3>
+            <p>Replace this placeholder with your Google Form embed code. Go to your Google Form → <strong>Send</strong> → <strong>&lt;/&gt;</strong> icon → copy the <code>&lt;iframe&gt;</code> code and paste it here.</p>
+            <p style="margin-top:12px;font-size:.78rem;color:var(--subtle)">The form will appear here styled and ready for registrations once embedded.</p>
+          </div>
+          <!-- END PLACEHOLDER -->
+
+        </div>
+        <!-- ═══ END GOOGLE FORM EMBED ═══ -->
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════ CTA ═══════ -->
+<div class="cta-band">
+  <div class="wrap" style="position:relative">
+    <div class="eyebrow white" style="justify-content:center;margin-bottom:16px">More from MPK Digital</div>
+    <h2 class="h2">Explore Our Digital Services</h2>
+    <p class="lead">Beyond training, MPK Digital offers Google Ads, web development, AI automation, and technical writing for businesses across East Africa.</p>
+    <div class="cta-btns">
+      <a href="digital-solutions.html" class="btn-white btn">View Services →</a>
+      <a href="contact.html" class="btn-outline-w btn">Contact Us</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-inner">
+      <div>
+        <div class="foot-logo">MPK<span>.</span>Digital</div>
+        <p class="foot-tag">Technology. Media. Digital Solutions.<br>Nairobi, Kenya</p>
+        <div class="foot-socials">
+          <div class="foot-soc">𝕏</div><div class="foot-soc">in</div>
+          <div class="foot-soc">▶</div><div class="foot-soc">f</div>
+        </div>
+      </div>
+      <div class="foot-col"><h5>Platform</h5><ul class="foot-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="media.html">Media Hub</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="learn.html">Learning Hub</a></li>
+        <li><a href="digital-solutions.html">Digital Solutions</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="ai-training.html" class="hl">🤖 AI Training</a></li>
+      </ul></div>
+      <div class="foot-col"><h5>Media</h5><ul class="foot-links">
+        <li><a href="media.html#technology">Technology</a></li>
+        <li><a href="media.html#ai">Artificial Intelligence</a></li>
+        <li><a href="media.html#marketing">Digital Marketing</a></li>
+        <li><a href="media.html#business">Digital Business</a></li>
+        <li><a href="media.html#culture">Media &amp; Culture</a></li>
+      </ul></div>
+      <div class="foot-col"><h5>Services</h5><ul class="foot-links">
+        <li><a href="digital-solutions.html#ads">Google Ads Marketing</a></li>
+        <li><a href="digital-solutions.html#web">Web Development</a></li>
+        <li><a href="digital-solutions.html#ai">AI &amp; Automation</a></li>
+        <li><a href="digital-solutions.html#writing">Technical Writing</a></li>
+        <li><a href="digital-solutions.html#cyber" class="hl">Cyber Café</a></li>
+      </ul></div>
+      <div class="foot-col"><h5>Learn</h5><ul class="foot-links">
+        <li><a href="learn.html#tutorials">Tutorials</a></li>
+        <li><a href="learn.html#guides">Guides</a></li>
+        <li><a href="learn.html#howto">How-To Articles</a></li>
+        <li><a href="learn.html#beginner">Beginner Resources</a></li>
+        <li><a href="learn.html#tools">Tools Explained</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-bottom">
+      <div class="foot-copy">© 2026 MPK Digital. All rights reserved. Nairobi, Kenya.</div>
+      <div class="foot-legal">
+        <a href="#">Privacy Policy</a><a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a><a href="sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script>
+window.addEventListener('scroll',()=>{
+  document.getElementById('nav').classList.toggle('scrolled',window.scrollY>8);
+});
+function toggleNav(){
+  const h=document.getElementById('ham'),m=document.getElementById('mob');
+  const open=!m.classList.contains('open');
+  h.classList.toggle('open',open);m.classList.toggle('open',open);
+  h.setAttribute('aria-expanded',String(open));
+}
+document.addEventListener('click',e=>{
+  const m=document.getElementById('mob'),h=document.getElementById('ham');
+  if(m&&h&&!m.contains(e.target)&&!h.contains(e.target)){
+    m.classList.remove('open');h.classList.remove('open');
+    h.setAttribute('aria-expanded','false');
+  }
+});
+function faqToggle(el){
+  const item=el.parentElement,was=item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(f=>f.classList.remove('open'));
+  if(!was)item.classList.add('open');
+}
+const obs=new IntersectionObserver(entries=>entries.forEach(e=>{
+  if(e.isIntersecting)e.target.classList.add('in');
+}),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
